@@ -8,5 +8,10 @@
  "pilar": "Transparencia",
  "formato": "reel 9:16",
  "origen": "organico",
- "portada_ms": 1900
+ "portada_ms": 1900,
+ "bufferPostIds": {
+  "instagram": "6b0e378d0da1630b29b823d0",
+  "facebook": "6b0e378dea667602cb7ee30d",
+  "linkedin": "6b0e378ecf30ce2bf033e3b9"
+ }
 }

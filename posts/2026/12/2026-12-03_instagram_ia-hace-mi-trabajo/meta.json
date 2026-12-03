@@ -2,7 +2,7 @@
  "post": "instagram-ia-hace-mi-trabajo",
  "red": "Instagram, Facebook y LinkedIn",
  "estado": "publicado (Buffer, 3/12/2026)",
- "fechaPublicacion": "2026-12-03",
+ "fechaPublicacion": "2026-12-03T17:03:00-05:00",
  "modo": "shareNow",
  "embudo": "BOFU",
  "pilar": "Rentabilidad",
@@ -11,5 +11,9 @@
  "duracion_s": 40.3,
  "portada_ms": 400,
  "musica": "AUD-187 «Mind Over Matter», GHATS (CC BY 4.0), crédito en el caption",
- "bufferPostIds": {}
+ "bufferPostIds": {
+  "instagram": "6b11e736937dd5358c18df49",
+  "facebook": "6b11e741229a54eca2f95ba6",
+  "linkedin": "6b11e74c229a54eca2f968d9"
+ }
 }
